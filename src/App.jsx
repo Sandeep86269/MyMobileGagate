@@ -26,9 +26,9 @@ function Navbar() {
   return (
     <header className="fixed inset-x-0 top-0 z-50 border-b border-slate-200/70 bg-white/82 backdrop-blur-2xl">
       <div className="container-px flex h-18 items-center justify-between py-3">
-        <a href="#home" className="flex items-center gap-3" aria-label="PhoneFix Pro home">
-          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-blue-600 to-emerald-500 text-white shadow-glow"><Wrench size={22} /></span>
-          <span className="text-xl font-black tracking-tight">PhoneFix<span className="text-blue-600"> Pro</span></span>
+        <a href="#home" className="flex items-center gap-3" aria-label="MyMobileGarage home">
+          <span className="grid h-11 w-11 place-items-center rounded-2xl bg-gradient-to-br from-blue-600 to-emerald-500 text-white shadow-glow"><Wrench size={23} /></span>
+          <span className="text-xl font-black tracking-tight">MyMobile<span className="text-blue-600">Garage</span></span>
         </a>
         <nav className="hidden items-center gap-7 lg:flex">
           {nav.map((item) => <a key={item.label} href={item.href} className="text-sm font-bold text-slate-600 hover:text-blue-600">{item.label}</a>)}
@@ -197,7 +197,7 @@ function Contact() {
             <div className="flex min-h-12 items-center gap-2 rounded-2xl bg-white/12 px-5 py-3 text-sm font-bold backdrop-blur"><MapPin size={18} /> {brand.address}</div>
           </div>
           <div className="mt-8 overflow-hidden rounded-3xl border border-white/20 bg-white/10">
-            <iframe title="PhoneFix Pro location map" className="h-64 w-full" loading="lazy" src="https://www.google.com/maps?q=New%20Delhi%20India&output=embed" />
+            <iframe title="PhoneFix Pro location map" className="h-64 w-full" loading="lazy" src="https://maps.google.com/maps?q=Sundar%20Nagar%20Mandi%20Himachal%20Pradesh&t=&z=13&ie=UTF8&iwloc=&output=embed" />
           </div>
         </div>
         <form onSubmit={(e) => e.preventDefault()} className="rounded-[2rem] bg-slate-50 p-5 shadow-premium ring-1 ring-slate-200 sm:p-8">
@@ -237,7 +237,7 @@ export default function App() {
       <TrustProcess />
       <Reviews />
       <Contact />
-      <footer className="bg-slate-950 px-4 py-10 text-center text-sm font-semibold text-slate-400">© 2026 {brand.name}. Premium mobile repair service. Built for fast calls, WhatsApp leads and repair bookings.</footer>
+      <footer className="bg-slate-950 px-4 py-10 text-center text-sm font-semibold text-slate-400">© 2026 MyMobileGarage. Premium mobile repair and doorstep service. Built for fast calls, WhatsApp leads and repair bookings.</footer>
       <StickyCta />
     </main>
   );
