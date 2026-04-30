@@ -2,10 +2,10 @@ import { BatteryCharging, Cpu, Droplets, PlugZap, ShieldCheck, Smartphone, Speak
 
 export const brand = {
   name: 'PhoneFix Pro',
-  phone: '+91 98765 43210',
-  phoneHref: '+919876543210',
-  whatsapp: 'https://wa.me/919876543210?text=Hi%2C%20I%20want%20to%20book%20a%20mobile%20repair%20service',
-  address: 'Main Market, New Delhi, India',
+  phone: '+91 8629860324',
+  phoneHref: '+918629860324',
+  whatsapp: 'https://wa.me/918629860324?text=Hi%2C%20I%20want%20to%20book%20a%20mobile%20repair%20service',
+  address: 'Main Market, Sunder Nagar, India',
 };
 
 export const heroImages = {
